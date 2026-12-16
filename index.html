@@ -665,6 +665,63 @@
                 border-top: 1px solid rgba(255,255,255,0.15);
             }
         }
+        /* =========================
+           PROFILE LINKS
+        ========================= */
+        
+        .profile-links {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 30px;
+        }
+        
+        .profile-links-list {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        
+            margin: 0;
+            padding: 0;
+            list-style: none;
+        }
+        
+        .profile-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        
+            min-height: 44px;
+            padding: 10px 22px;
+        
+            border: 1px solid #003366;
+            border-radius: 4px;
+        
+            background: #003366;
+            color: #ffffff;
+        
+            font-size: 15px;
+            line-height: 1.5;
+            text-decoration: none;
+            white-space: nowrap;
+        
+            transition: background-color 0.2s ease;
+        }
+        
+        .profile-link:hover {
+            background: #00264d;
+        }
+        
+        .profile-link:focus-visible {
+            outline: 3px solid #003366;
+            outline-offset: 4px;
+        }
+        
+        @media (max-width: 800px) {
+            .profile-links {
+                padding: 0 20px;
+            }
+        }
 
 
 
@@ -799,7 +856,58 @@
 
 </section>
 
+<nav class="profile-links" aria-label="研究者プロフィール・関連リンク">
 
+    <ul class="profile-links-list">
+
+        <li>
+            <a
+                class="profile-link"
+                href="https://researchmap.jp/tohbayashi"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                researchmap
+            </a>
+        </li>
+
+        <li>
+            <a
+                class="profile-link"
+                href="https://orcid.org/0009-0001-9153-466X"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                ORCID
+            </a>
+        </li>
+
+        <li>
+            <a
+                class="profile-link"
+                href="https://jfly.shigen.info/home/list/user/10270"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="国立遺伝学研究所 jFlyデータベース"
+            >
+                jFly
+            </a>
+        </li>
+
+        <li>
+            <a
+                class="profile-link"
+                href="https://www.cellpattern.lif.kyoto-u.ac.jp/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                碓井グループ
+            </a>
+        </li>
+
+    </ul>
+
+</nav>
 
 <!-- =========================
      ABOUT
@@ -828,32 +936,14 @@
         <p> 
             所属：京都大学 大学院生命科学研究科 多細胞体構築学講座 細胞認識学分野（→改名 生殖生物学分野）<br>
             博士課程後期１年　<br>
-            動物が外部・内部環境の変化を捉える「五感」や「痛覚受容」の神経メカニズムがモチベーションです。将来的に偏頭痛の研究にも興味があります。　<br>
-            卒業研究では、視床下部の機能異常に関わる難治性疾患の発症機構の解明を目指し、関連するタンパク質間の相互作用を調べました。
+            動物が外部・内部環境の変化を捉える「五感」や「痛覚受容」の神経メカニズムを研究しています。　<br>
+            卒研では、視床下部の機能異常に関わる難治性疾患の発症機構の解明を目指し、関連するタンパク質間の相互作用を検証しました。
         </p>
         <p>
             所属学会：日本神経科学学会、日本分子生物学会、日本メカノバイオロジー学会
-        </p><br><br>
-
-
-        <h3>Links</h3>
-        <a href="https://www.cellpattern.lif.kyoto-u.ac." target="_blank">
-              ◾️甲斐（上村）研究室　碓井グループ
-        </a><br>
-
-        <a href="https://orcid.org/0009-0001-9153-466X" target="_blank">
-              ◾️ORCID：0009-0001-9153-466X
-        </a><br>
-            
-        <a href="https://researchmap.jp/tohbayashi" target="_blank">
-              ◾️Researchmap
-        </a><br>
-        
-        <a href="https://jfly.shigen.info/home/list/user/10270" target="_blank">
-              ◾️国立遺伝学研究所 jFlyデータベース
-        </a>
+            参加学会：Behavioral Neurogenetics of Drosophila Larva, Japanese Drosophila Research Conference 
+        </p>
        
-
     </div>
 
 </section>
